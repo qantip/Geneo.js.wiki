@@ -1,4 +1,7 @@
 # Welcome to the Geneo.js wiki!
 
-There is nothing to spot.
+* [History](https://github.com/qantip/Geneo.js/wiki/History)
+* [TroubleShooting](https://github.com/qantip/Geneo.js/wiki/Troubleshooting)
+
+
 
